@@ -1,0 +1,6 @@
+interface:
+  display_name: "Research"
+  short_description: "派发后台研究 agent，核验高可信事实并保存带引用的 Markdown 报告"
+  default_prompt: "使用 $research 根据一手来源核验这个问题，并保存带引用的研究报告。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "Select Programs"
+  short_description: "通过证据研究和分轮访谈确定最终申请组合、优先级与条件分支"
+  default_prompt: "使用 $select-programs 根据我的目标和初步候选池形成完整选校决策包。"
+policy:
+  allow_implicit_invocation: true
+

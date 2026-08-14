@@ -1,0 +1,16 @@
+.private/
+.cache/
+
+.env
+.env.*
+!.env.example
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

@@ -1,0 +1,6 @@
+interface:
+  display_name: "XHS Setup"
+  short_description: "使用 Docker Compose 配置、登录并诊断小红书 MCP 服务"
+  default_prompt: "使用 $xhs-setup 配置并验证本地小红书 MCP。"
+policy:
+  allow_implicit_invocation: false

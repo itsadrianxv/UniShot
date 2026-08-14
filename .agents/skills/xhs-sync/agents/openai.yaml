@@ -1,0 +1,13 @@
+interface:
+  display_name: "XHS Sync"
+  short_description: "按 full 或 delta 模式同步小红书经验并整理为逐帖 Markdown"
+  default_prompt: "使用 $xhs-sync 更新本地小红书申请经验库。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "xiaohongshu"
+      description: "本地小红书内容读取服务"
+      transport: "streamable_http"
+      url: "http://localhost:18060/mcp"
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,6 @@
+interface:
+  display_name: "XHS Topic Report"
+  short_description: "读取本地规范化小红书笔记，生成可追溯的申请专题报告"
+  default_prompt: "使用 $xhs-topic-report 从本地笔记生成一份申请专题报告。"
+policy:
+  allow_implicit_invocation: false

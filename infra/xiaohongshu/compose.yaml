@@ -1,0 +1,20 @@
+name: unishot-xiaohongshu
+
+services:
+  xiaohongshu-mcp:
+    image: xpzouying/xiaohongshu-mcp:v2.5.0
+    container_name: unishot-xiaohongshu-mcp
+    restart: unless-stopped
+    tty: true
+    volumes:
+      - ../../.private/xiaohongshu/data:/app/data
+      - ../../.private/xiaohongshu/images:/app/images
+    environment:
+      COOKIES_PATH: /app/data/cookies.json
+      HOME: /app/data/home
+      XDG_CONFIG_HOME: /app/data/config
+      AUTH_TOKEN: ${AUTH_TOKEN:-}
+      XHS_PROXY: ${XHS_PROXY:-}
+    ports:
+      - "${XHS_PORT:-18060}:18060"
+
